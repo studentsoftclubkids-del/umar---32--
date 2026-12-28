@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.umar30 {
+    background-color: #f6e036;
+    padding: 60px 20px;
+}
+
+.umar31 {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.umar32 {
+    font-size: 46px;
+    font-weight: bold;
+    color: #181818;
+    margin-bottom: 18px;
+    max-width: 720px;
+}
+
+.umar33 {
+    font-size: 18px;
+    color: #2b2b2b;
+    margin-bottom: 40px;
+}
+
+.umar36 {
+    background-color: #181818;
+    color: #f6e036;
+    text-align: center;
+    padding: 22px;
+    font-size: 16px;
+}
