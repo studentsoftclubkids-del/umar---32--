@@ -67,3 +67,25 @@
     font-size: 15px;
     color: #cccccc;
 }
+@media (max-width: 768px) {
+    .umar30 {
+        padding: 40px 15px;
+    }
+
+    .umar31 {
+        width: 95%;
+    }
+
+    .umar32 {
+        font-size: 32px;
+    }
+
+    .umar34 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .umar35 {
+        width: 100%;
+    }
+}
