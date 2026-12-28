@@ -36,3 +36,34 @@
     padding: 22px;
     font-size: 16px;
 }
+.umar34 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.umar35 {
+    background-color: #181818;
+    width: 48.5%;
+    padding: 25px 30px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.umar35 i {
+    font-size: 26px;
+    color: #f6e036;
+}
+
+.umar35 h2 {
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.umar35 p {
+    font-size: 15px;
+    color: #cccccc;
+}
